@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6h04iq6l4677"
-path="res://.godot/imported/Saiki Kusuo.jpg-de305702a864de529933be4b8bafd861.ctex"
+uid="uid://y1trswduailf"
+path="res://.godot/imported/2d_animation_player-run.webp-435f889b110f53dd2ef2dd4fda8aff49.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Saiki Kusuo.jpg"
-dest_files=["res://.godot/imported/Saiki Kusuo.jpg-de305702a864de529933be4b8bafd861.ctex"]
+source_file="res://art/2d_animation_player-run.webp"
+dest_files=["res://.godot/imported/2d_animation_player-run.webp-435f889b110f53dd2ef2dd4fda8aff49.ctex"]
 
 [params]
 
